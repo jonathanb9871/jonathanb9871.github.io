@@ -16,7 +16,3 @@ Imagine the goal "I want to lose 20kg." That might be the ultimte goal, but inst
 
 The saying **"A journey of a thousand miles starts with the first step"** might be very fitting here.
 Consistency over time time compounds like nothing else.
-
-- Jonny
-
-
